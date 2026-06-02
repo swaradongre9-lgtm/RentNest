@@ -1,0 +1,12 @@
+htdocs/
+└── rentals/
+    ├── assets/         # Images, CSS, JS if needed
+    ├── config.php      # DB connection
+    ├── functions.php   # Helper functions + DB queries
+    ├── header.php      # Common header
+    ├── footer.php      # Common footer
+    ├── index.php       # Dashboard
+    ├── category.php    # Category products
+    ├── product.php     # Single product page
+    ├── rent.php        # Rent form
+    └── schema.sql      # Database schema
